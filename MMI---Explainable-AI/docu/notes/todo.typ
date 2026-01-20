@@ -1,0 +1,3 @@
+- Ablauf der Fokusgruppe genauer Beschreiben
+- takeaways von der Fokusgruppe
+  - wichtigste Erkenntnisse aus der Fokusgruppe

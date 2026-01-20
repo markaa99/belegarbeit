@@ -1,0 +1,17 @@
+Meeting 26.05.
+
+- UCD zu Beginn ankündigen und mehrfach darin verorten
+- Methoden in UCD verorten
+- Immer anonymisiert arbeiten (keine Klarnamen)
+- Nicht alles aus Tabelle in Fokusgruppe umsetzen
+- Tooltips: in Nutzung langsam, nicht so schnell wie das Auge (Maus)
+    - nicht da einsetzen, wo viel verglichen werden muss
+    - nicht so, dass man es häufig braucht
+- Präferenzen statisch aus Literatur in Ordnung
+- statische Wiedergabe ("statt Präsentation")
+- Mehrschichtigkeit:
+    - visuell in mehreren Schichten?
+    - Ebenen vllt tatsächlich visuell repräsentieren (signalisieren, wo man gerade ist)
+    - Information digest: wie umfangreich?
+
+- In Ausarbeitung darauf hinweisen, welche XAI questions mit unseren Features reagiert Wiedergabe
